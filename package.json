@@ -1,0 +1,21 @@
+{
+  "name": "folio-pdf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Folio – a PDF reader that turns PDFs into Q&A quizzes and video summaries. Installable PWA.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
+  }
+}
